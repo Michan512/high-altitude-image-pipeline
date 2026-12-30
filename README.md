@@ -84,3 +84,13 @@ rows, if any, were lost. Decode the fallback directory separately.
   Power is the sum of Pi 5 PMIC rails (`vcgencmd pmic_read_adc`), so it reads
   lower than a USB-C meter (no 5 V USB devices or regulator losses) and does
   not include disk writeback after the process exits.
+
+## License
+
+The code in this repository is under the MIT License, see [LICENSE](LICENSE).
+
+`mhab_postflight` and `mhab_test` are built against
+[ezpwd-reed-solomon](https://github.com/pjkundert/ezpwd-reed-solomon), which is
+not included here and is licensed under GPLv3 (or commercially). If you
+distribute those two compiled programs, the GPLv3 terms apply to them. The
+flight program does not use ezpwd.
