@@ -1,8 +1,13 @@
-# MHAB image archiver (format v3)
+# High-Altitude Image Pipeline
 
-Stores RAW16 frames from the telescope camera (Player One Apollo 428M Max,
-3216 x 2208, 12-bit ADC) compressed losslessly and protected with Reed-Solomon,
-and recovers them after the flight.
+Fault-tolerant image storage for a solar telescope camera on a high-altitude
+balloon, built for the Monash High Altitude Balloon (MHAB) team. It compresses
+12-bit RAW frames losslessly on a Raspberry Pi CM5, protects them with
+Reed-Solomon error correction, and recovers them on the ground after radiation
+or storage damage.
+
+Camera: Player One Apollo 428M Max, 3216 x 2208, 12-bit ADC, stored as RAW16.
+File format: v3.
 
     in flight:    capture + checksum -> predict -> bit-shuffle -> LZ4 -> RS encode -> SSD
     post flight:  SSD -> RS repair -> LZ4 -> undo -> check / repair RAM flips -> PGM or FITS
