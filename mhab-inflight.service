@@ -1,0 +1,33 @@
+# systemd unit for the in-flight archiver, implementing the HASP proposal's
+# process-level protection: restart after 5 s, "alive" signal, reboot after
+# more than five failures in ten minutes.
+#
+# Adjust User and the paths, then:
+#   sudo cp mhab-inflight.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now mhab-inflight
+#
+# RequiresMountsFor is deliberately absent: if the SSD is missing the archiver
+# must still start and use the fallback. Create /mnt/ssd so that it is NOT
+# writable by User while unmounted (root-owned, mode 755); otherwise a missing
+# SSD would go unnoticed and frames would fill the system disk.
+
+[Unit]
+Description=MHAB in-flight image archiver
+After=local-fs.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+StartLimitAction=reboot
+
+[Service]
+Type=notify
+User=mhab
+WorkingDirectory=/opt/mhab
+ExecStart=/opt/mhab/mhab_inflight --source /opt/mhab/gray16bit_linear --archive /mnt/ssd/mhab_archive --fallback /home/mhab/mhab_fallback
+WatchdogSec=15
+Restart=always
+RestartSec=5
+# Time to drain the ring buffer after SIGTERM.
+TimeoutStopSec=60
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,91 @@
+[monitor] idle   0.0s  cpu n/a  rss n/a  1.87 W  48.5 C
+[monitor] idle   2.0s  cpu n/a  rss n/a  1.69 W  49.0 C
+[monitor] idle   4.3s  cpu n/a  rss n/a  1.69 W  49.0 C
+[monitor] idle   6.5s  cpu n/a  rss n/a  1.69 W  48.0 C
+[monitor] idle   8.5s  cpu n/a  rss n/a  1.70 W  48.0 C
+[monitor] run    0.5s  cpu 252%  rss 60 MB  3.60 W  50.1 C
+[monitor] run    2.5s  cpu 319%  rss 40 MB  3.90 W  54.0 C
+[monitor] run    4.8s  cpu 216%  rss 52 MB  5.13 W  55.1 C
+[monitor] run    7.0s  cpu 0%  rss 28 MB  2.51 W  51.2 C
+[monitor] run    9.0s  cpu 0%  rss 28 MB  2.53 W  51.2 C
+[monitor] run   11.0s  cpu 0%  rss 28 MB  2.04 W  50.1 C
+[monitor] run   13.3s  cpu 0%  rss 52 MB  3.79 W  50.1 C
+[monitor] run   15.5s  cpu 0%  rss 75 MB  2.25 W  50.1 C
+[monitor] run   17.5s  cpu 0%  rss 76 MB  2.06 W  50.1 C
+[monitor] run   19.5s  cpu 0%  rss 76 MB  2.06 W  49.0 C
+[monitor] run   21.8s  cpu 0%  rss 76 MB  2.04 W  49.0 C
+[monitor] run   23.8s  cpu 64%  rss 40 MB  3.84 W  50.1 C
+  [frame_00000002.mhab] RAM bit flip repaired in rows 945-1079
+  [frame_00000003.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000004.mhab] suspect rows 2160-2179 (RAM corruption before encoding)
+  [frame_00000005.mhab] suspect rows 405-539 (RAM corruption before encoding)
+  [frame_00000008.mhab] RAM bit flip repaired in rows 1890-2024
+  [frame_00000009.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000010.mhab] suspect rows 1755-1889 (RAM corruption before encoding)
+  [frame_00000011.mhab] suspect rows 405-539 (RAM corruption before encoding)
+  [frame_00000014.mhab] RAM bit flip repaired in rows 1080-1214
+  [frame_00000015.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000016.mhab] suspect rows 405-539 (RAM corruption before encoding)
+  [frame_00000017.mhab] suspect rows 675-809 (RAM corruption before encoding)
+  [frame_00000020.mhab] RAM bit flip repaired in rows 1215-1349
+  [frame_00000021.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000022.mhab] suspect rows 405-539 (RAM corruption before encoding)
+  [frame_00000023.mhab] suspect rows 1080-1214 (RAM corruption before encoding)
+  [frame_00000026.mhab] RAM bit flip repaired in rows 675-809
+  [frame_00000027.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000028.mhab] suspect rows 1620-1754 (RAM corruption before encoding)
+  [frame_00000029.mhab] suspect rows 1890-2024 (RAM corruption before encoding)
+  [frame_00000032.mhab] RAM bit flip repaired in rows 1890-2024
+  [frame_00000033.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000034.mhab] suspect rows 0-134 (RAM corruption before encoding)
+  [frame_00000035.mhab] suspect rows 945-1079 (RAM corruption before encoding)
+  [frame_00000038.mhab] RAM bit flip repaired in rows 810-944
+  [frame_00000039.mhab] RAM bit flip repaired in rows 0-2179
+  [frame_00000040.mhab] suspect rows 810-944 (RAM corruption before encoding)
+  [frame_00000041.mhab] suspect rows 540-674 (RAM corruption before encoding)
+  [frame_00000043.mhab] lost rows 0-539
+  [frame_00000044.mhab] lost rows 0-539
+  [frame_00000044.mhab] RAM bit flip repaired in rows 1890-2024
+  [frame_00000045.mhab] lost rows 0-404
+  [frame_00000045.mhab] RAM bit flip repaired in rows 405-2179
+  [frame_00000046.mhab] lost rows 0-404
+  [frame_00000046.mhab] suspect rows 1755-1889 (RAM corruption before encoding)
+  [frame_00000047.mhab] lost rows 0-404
+  [frame_00000048.mhab] lost rows 0-539
+  [frame_00000049.mhab] unreadable: metadata unrecoverable
+  [frame_00000050.mhab] unreadable: metadata unrecoverable
+  [frame_00000051.mhab] unreadable: metadata unrecoverable
+  [frame_00000052.mhab] unreadable: metadata unrecoverable
+  [frame_00000053.mhab] unreadable: metadata unrecoverable
+  [frame_00000054.mhab] unreadable: metadata unrecoverable
+
+==== DECODE SUMMARY ====
+  frames:              55
+  exact:               29   (bit-identical to capture, RAM repairs included)
+  unreadable:          6
+  chunks lost:         21
+  chunks suspect:      15   (RAM corruption before encoding)
+  RAM bits repaired:   141
+  codewords:           1217872
+    clean:             954707
+    corrected by RS:   235805  (3771665 bytes repaired)
+    unrecoverable:     27360
+  throughput:          14.4 MB/s over 24.2 s
+==== MONITOR SUMMARY (postflight) ====
+  command:            ./mhab_postflight /home/michan/mhab_data/sim_run/archive --out /home/michan/mhab_data/sim_run/recovered --format pgm
+  exit code:          2
+  duration:           24.25 s
+  process CPU:        avg 66.8%  peak 382.2%  (16.20 CPU s)
+  process RAM:        avg 56.2 MB  peak 141.3 MB (ru_maxrss)
+  system CPU:         avg 19.6%  peak 100.0%
+  system RAM:         avg 1873.0 MB  peak 1938.0 MB
+  temperature:        start 48.5 C  max 55.1 C
+  throttled:          no
+  power idle avg:     1.740 W
+  power run avg:      2.875 W  max 5.829 W
+  energy (run):       69.73 J
+  energy above idle:  27.54 J
+  power note:         PMIC rail sum reads lower than a USB-C meter (no 5 V USB
+                      devices, no regulator losses); disk writeback after exit
+                      is not included.
+  files:              /home/michan/mhab_data/sim_run/monitor/postflight_samples.csv, /home/michan/mhab_data/sim_run/monitor/postflight_summary.txt

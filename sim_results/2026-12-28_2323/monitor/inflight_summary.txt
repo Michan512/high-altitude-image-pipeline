@@ -1,0 +1,18 @@
+==== MONITOR SUMMARY (inflight) ====
+  command:            ./mhab_ramsim --source gray16bit_linear --archive sim_run/archive --pattern mission --frames 55
+  exit code:          0
+  duration:           29.25 s
+  process CPU:        avg 17.6%  peak 104.0%  (5.16 CPU s)
+  process RAM:        avg 296.6 MB  peak 339.1 MB (ru_maxrss)
+  system CPU:         avg 11.7%  peak 42.0%
+  system RAM:         avg 2001.1 MB  peak 2079.4 MB
+  temperature:        start 47.4 C  max 50.7 C
+  throttled:          no
+  power idle avg:     1.796 W
+  power run avg:      2.507 W  max 4.719 W
+  energy (run):       73.35 J
+  energy above idle:  20.81 J
+  power note:         PMIC rail sum reads lower than a USB-C meter (no 5 V USB
+                      devices, no regulator losses); disk writeback after exit
+                      is not included.
+  files:              sim_run/monitor/inflight_samples.csv, sim_run/monitor/inflight_summary.txt

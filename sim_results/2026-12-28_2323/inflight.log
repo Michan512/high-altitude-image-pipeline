@@ -1,0 +1,44 @@
+[monitor] idle   0.0s  cpu n/a  rss n/a  1.92 W  48.0 C
+[monitor] idle   2.0s  cpu n/a  rss n/a  2.02 W  47.4 C
+[monitor] idle   4.3s  cpu n/a  rss n/a  1.70 W  46.9 C
+[monitor] idle   6.3s  cpu n/a  rss n/a  1.71 W  46.9 C
+[monitor] idle   8.3s  cpu n/a  rss n/a  1.65 W  48.0 C
+[monitor] run    0.3s  cpu 96%  rss 77 MB  2.75 W  48.5 C
+[Main] archive has 0 frames; next id 1
+[Fault] Main: started, next id 1
+[monitor] run    2.5s  cpu 20%  rss 254 MB  2.42 W  48.5 C
+[monitor] run    4.5s  cpu 0%  rss 173 MB  1.91 W  49.6 C
+[monitor] run    6.5s  cpu 0%  rss 173 MB  1.92 W  48.5 C
+[monitor] run    8.8s  cpu 28%  rss 324 MB  2.26 W  49.0 C
+[monitor] run   10.8s  cpu 0%  rss 324 MB  1.95 W  49.6 C
+[monitor] run   12.8s  cpu 76%  rss 228 MB  3.53 W  49.0 C
+[monitor] run   15.0s  cpu 24%  rss 340 MB  2.24 W  49.0 C
+[monitor] run   17.3s  cpu 0%  rss 340 MB  1.94 W  49.0 C
+[monitor] run   19.3s  cpu 16%  rss 324 MB  2.23 W  49.6 C
+[monitor] run   21.5s  cpu 24%  rss 324 MB  3.45 W  50.1 C
+[monitor] run   23.8s  cpu 0%  rss 324 MB  1.92 W  49.6 C
+[monitor] run   25.8s  cpu 24%  rss 340 MB  3.31 W  50.1 C
+[monitor] run   28.0s  cpu 28%  rss 340 MB  3.29 W  50.7 C
+[Fault] Main: clean stop
+[Main] frames captured=55 written=55 dropped=0 failed=0
+[Main] encode ms avg=60.1 max=87.1, write ms avg=278.7 max=420.5, latency ms max=3485
+[Main] ring high water=10/24
+[Main] compression 3.041:1, file/raw=0.377, 14 h flight (92400 frames) = 586.2 GB
+==== MONITOR SUMMARY (inflight) ====
+  command:            ./mhab_ramsim --source gray16bit_linear --archive sim_run/archive --pattern mission --frames 55
+  exit code:          0
+  duration:           29.25 s
+  process CPU:        avg 17.6%  peak 104.0%  (5.16 CPU s)
+  process RAM:        avg 296.6 MB  peak 339.1 MB (ru_maxrss)
+  system CPU:         avg 11.7%  peak 42.0%
+  system RAM:         avg 2001.1 MB  peak 2079.4 MB
+  temperature:        start 47.4 C  max 50.7 C
+  throttled:          no
+  power idle avg:     1.796 W
+  power run avg:      2.507 W  max 4.719 W
+  energy (run):       73.35 J
+  energy above idle:  20.81 J
+  power note:         PMIC rail sum reads lower than a USB-C meter (no 5 V USB
+                      devices, no regulator losses); disk writeback after exit
+                      is not included.
+  files:              sim_run/monitor/inflight_samples.csv, sim_run/monitor/inflight_summary.txt

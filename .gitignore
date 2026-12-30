@@ -1,0 +1,15 @@
+/mhab_inflight
+/mhab_postflight
+/mhab_test
+/ezpwd/
+/gray16bit_linear/
+/mhab_archive/
+/exported/
+/functional_run/
+/rs_damage/
+/mhab_ramsim
+/sim_run/
+/sim_results/*/archive/
+/sim_results/*/recovered/
+/sim_results/*/gray16bit_linear/
+/sim_results/*/previews/
